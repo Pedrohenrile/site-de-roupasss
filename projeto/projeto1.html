@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coleções - Sua Loja</title>
+  <link rel="stylesheet" href="projeto.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+     <script defer src="projeto.js"></script>
+ 
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <a href="projeto.html">StyleMan</a>
+        </div>
+        <nav class="nav">
+            <a href="projeto.html">Início</a>
+            <a href="projeto1.html" class="active">Coleção</a>
+            <a href="projeto2.html">Sobre</a>
+            <a href="projeto3.html">Contato</a>
+        </nav>
+        <div class="header-actions">
+            <button class="cart-button"><i class="fas fa-shopping-cart"></i> Carrinho (<span id="cart-count">0</span>)</button>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="collection-intro">
+            <div class="collection-intro-text">
+                <h1>Nossas Coleções</h1>
+                <p>Explore as peças selecionadas com cuidado para o seu estilo. Encontre o look perfeito para qualquer ocasião.</p>
+            </div>
+        </section>
+        
+        <section class="collections-grid">
+            <div class="collection-item">
+                <img src="images/colecao-casual.jpg" alt="Coleção Casual">
+                <div class="collection-overlay">
+                    <h2>Coleção Casual</h2>
+                    <p>Conforto e estilo para o dia a dia.</p>
+                    <a href="#casual" class="cta-button">Ver Peças</a>
+                </div>
+            </div>
+
+            <div class="collection-item">
+                <img src="images/colecao-formal.jpg" alt="Coleção Formal">
+                <div class="collection-overlay">
+                    <h2>Coleção Formal</h2>
+                    <p>Elegância e sofisticação para ocasiões especiais.</p>
+                    <a href="#formal" class="cta-button">Ver Peças</a>
+                </div>
+            </div>
+
+            <div class="collection-item">
+                <img src="images/colecao-esportiva.jpg" alt="Coleção Esportiva">
+                <div class="collection-overlay">
+                    <h2>Coleção Esportiva</h2>
+                    <p>Tecnologia e design para a sua rotina de exercícios.</p>
+                    <a href="#esportiva" class="cta-button">Ver Peças</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="casual" class="products-by-collection">
+            <h2>Coleção Casual</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <img src="images/camiseta-basica-2.jpg" alt="Camiseta Casual">
+                    <h3>Camiseta de Algodão</h3>
+                    <p>R$ 89,90</p>
+                    <button class="add-to-cart">Comprar</button>
+                </div>
+                <div class="product-card">
+                    <img src="images/bermuda-cargo.jpg" alt="Bermuda Cargo">
+                    <h3>Bermuda Cargo</h3>
+                    <p>R$ 129,90</p>
+                    <button class="add-to-cart">Comprar</button>
+                </div>
+                <div class="product-card">
+                    <img src="images/tenis-casual.jpg" alt="Tênis Casual">
+                    <h3>Tênis de Couro</h3>
+                    <p>R$ 249,90</p>
+                    <button class="add-to-cart">Comprar</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="formal" class="products-by-collection">
+            <h2>Coleção Formal</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <img src="images/camisa-social.jpg" alt="Camisa Social">
+                    <h3>Camisa Social Slim</h3>
+                    <p>R$ 159,90</p>
+                    <button class="add-to-cart">Comprar</button>
+                </div>
+                <div class="product-card">
+                    <img src="images/calca-sarja.jpg" alt="Calça de Sarja">
+                    <h3>Calça de Sarja</h3>
+                    <p>R$ 179,90</p>
+                    <button class="add-to-cart">Comprar</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="esportiva" class="products-by-collection">
+            <h2>Coleção Esportiva</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <img src="images/jaqueta-esportiva.jpg" alt="Jaqueta Esportiva">
+                    <h3>Jaqueta Corta-Vento</h3>
+                    <p>R$ 219,90</p>
+                    <button class="add-to-cart">Comprar</button>
+                </div>
+                <div class="product-card">
+                    <img src="images/bermuda-esportiva.jpg" alt="Bermuda Esportiva">
+                    <h3>Bermuda de Treino</h3>
+                    <p>R$ 99,90</p>
+                    <button class="add-to-cart">Comprar</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Sobre Nós</h4>
+                <p>Moda masculina de alta qualidade com foco em durabilidade e design.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Redes Sociais</h4>
+                <a href="#"><i class="fab fa-instagram"></i> Instagram</a><br>
+                <a href="#"><i class="fab fa-facebook-f"></i> Facebook</a>
+            </div>
+            <div class="footer-section">
+                <h4>Contato</h4>
+                <p>Email: contato@sua-loja.com</p>
+                <p>Telefone: (00) 99999-9999</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Sua Loja - Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
